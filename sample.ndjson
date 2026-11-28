@@ -1,0 +1,5 @@
+{"id": "e1", "payment": "p1", "kind": "payment", "cents": 120000, "ts": "2026-01-01T09:00:00Z"}
+{"id": "e2", "payment": "p1", "kind": "settlement", "cents": 119000, "ts": "2026-01-02T09:00:00Z"}
+{"id": "e3", "payment": "p2", "kind": "payment", "cents": 500, "ts": "2026-01-01T09:00:00Z"}
+{"id": "e4", "payment": "p2", "kind": "settlement", "cents": 500, "ts": "2026-01-02T09:00:00Z"}
+{}
